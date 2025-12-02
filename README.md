@@ -164,3 +164,6 @@ streamlit run Dashboard.py --server.port 8502
 5. **Multi-class**: Predict grades (A/B/C/D/F) instead
 
 ## Screenshots 
+<img width="1920" height="1080" alt="Screenshot 2025-12-01 at 9 19 57 PM (2)" src="https://github.com/user-attachments/assets/27f674e1-60c6-4ef8-b739-4089417b6180" />
+<img width="1920" height="1080" alt="Screenshot 2025-12-01 at 9 20 02 PM (2)" src="https://github.com/user-attachments/assets/62d10dba-bb29-4f4f-bdbe-aa9c40517dba" />
+
