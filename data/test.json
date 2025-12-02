@@ -1,0 +1,8 @@
+{
+    "student_data": {
+        "study_hours": 3.0,
+        "attendance": 55.0,
+        "assignments": 3.5,
+        "previous_score": 42.0
+    }
+}
